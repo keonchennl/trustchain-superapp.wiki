@@ -29,4 +29,6 @@ This page contains agenda and notes from meetings.
 - start with #3 since it's best to collaborate on it
 
 ### Notes 
-- 
+- meetings
+  - Keon works on Modays
+  - make a schedule that fits everyone tomorrow after the lecture
