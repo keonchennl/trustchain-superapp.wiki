@@ -1,6 +1,7 @@
 This page contains agenda and notes from meetings.
 
 ## 8 Mar 2020
+> Chaired by Marko
 ### Agenda
 - add Quinten and Péter to this repo
 - we have new issues
